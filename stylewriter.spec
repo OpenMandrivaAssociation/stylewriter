@@ -4,7 +4,7 @@ Version:	0.9.9
 Release:	25
 License:	GPL
 Group:		System/Printing
-URL:		https://homepage.mac.com/monroe/styl/
+URL:		https://github.com/Godzil/lpstyl/
 Source:		http://homepage.mac.com/monroe/styl/stylewriter.tar.gz
 Patch0:		stylewriter-gcc4.patch
 #BuildRequires:	netatalk-devel
