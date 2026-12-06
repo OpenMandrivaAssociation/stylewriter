@@ -18,7 +18,7 @@ This is a driver for certain types of Apple StyleWriter printers.
 %prep
 
 %setup -q -n %{name}
-%patch0 -p0
+%patch 0 -p0
 
 %build
 
